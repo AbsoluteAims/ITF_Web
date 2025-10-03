@@ -1,0 +1,30 @@
+nav {
+    background-color: rgb(42, 106, 165);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body {
+    margin: 0;
+}
+
+.container .details {
+    display: block;
+    margin-left: 15px;
+}
+.container {
+    margin: 15px;
+}
+
+.container h2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+textarea {
+    display: flex;
+    width: 800px;
+}
+
